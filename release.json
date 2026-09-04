@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "gitSha": "bbcd460f4193d0aa5fabaa6908a1d12e32f4b1ca",
+  "releaseId": "bbcd460f4193",
+  "generatedAt": "2026-09-04T08:58:45.938Z",
+  "criticalManifestVersion": "f815093a1457",
+  "totalFiles": 121,
+  "totalBytes": 80521043,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "assets/changyuan/changyuan-idle.png",
+      "bytes": 1246278,
+      "sha256": "be3bd79e353ab89bba118ed66054398f9620b0a0556c38c81bc4768fca5ebe41"
+    },
+    {
+      "path": "assets/changyuan/changyuan-report.webm",
+      "bytes": 672022,
+      "sha256": "9609da94bd9b49ce707cc793e39682412eb75335a6e8315bf06978ba78fc5fab"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/camp.d18fc04241.png",
+      "bytes": 6471057,
+      "sha256": "d18fc0424124494e4405ce5df2ebf38a90dc4b110bf2e30293accc4e08cb8320"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/cavalry.24fbe52ad2.png",
+      "bytes": 4529968,
+      "sha256": "24fbe52ad23b5a398c45936c70829d037a40bb3760b1b52965e2a2137623e4a5"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/dao.687dfb6b12.png",
+      "bytes": 492038,
+      "sha256": "687dfb6b123083ee33d0f3ace6256af5252cbad300cd9d01c73b14cb6d436e9e"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/daoIdle.4d0c50e595.png",
+      "bytes": 1012539,
+      "sha256": "4d0c50e595cb8bd6acecc9a406b494f7f586591b064d0d250333faddf4fd4991"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/gong.f8dfa75210.png",
+      "bytes": 922494,
+      "sha256": "f8dfa75210eee627370b72714faddb1d658b751dbbe8aae9b8a5e9628fc70074"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/gongIdle.01d7dce810.png",
+      "bytes": 1224045,
+      "sha256": "01d7dce810a6a4a61809aa5f35d30d43c3ee13a2f98c3bf1949d5224be99fc15"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/heavyShield.a6c71bc4c1.png",
+      "bytes": 5443279,
+      "sha256": "a6c71bc4c18546a4e4aad44ee78f4ddc156e94d1f87892b06be8a73a1b0f8802"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/infantry.a3ad629516.png",
+      "bytes": 5391086,
+      "sha256": "a3ad629516fdcba225f721f43092bf4a17d188bc6a9be16fda2f38d1381d3105"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/ji.8e8fe83a5a.png",
+      "bytes": 1092611,
+      "sha256": "8e8fe83a5a08f4031be866d1b518ec7bd9ab505a3538b83f08e38bfd82a5c601"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/jiIdle.2051c1bf8d.png",
+      "bytes": 1968354,
+      "sha256": "2051c1bf8d9a44be94ce9b99be3106d7d8f87e71600ed3504cc45fd8f6313638"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/manifest.json",
+      "bytes": 9558,
+      "sha256": "3a00d87dc0cdd5da3619943d730c5e27df270dc444fb314e7d1c20e306fc268d"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/masu-1.3fd64a5423.png",
+      "bytes": 5100237,
+      "sha256": "3fd64a5423c3f0e999056883edf86db1e6a528f4df350ca436e9493222777bad"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/masu-2.d3ca9bf5d0.png",
+      "bytes": 4500454,
+      "sha256": "d3ca9bf5d08f0fef9074aec42a1fd2f5140d3c6db4a887f07c5266518e6997a6"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/qiang.d490d160dc.png",
+      "bytes": 305680,
+      "sha256": "d490d160dc27f75a78bf1c3b9c4802b407b62018723feb512971ede05966c0fb"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/qiangIdle.65fa536441.png",
+      "bytes": 569919,
+      "sha256": "65fa536441a33a9bd935ad8acffa225d2b7db365d8faa9403766668366cf630e"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/swordShield.2d12e93030.png",
+      "bytes": 4107167,
+      "sha256": "2d12e93030f9d42c3076eea9ac33a946c638faaaf103563a38c6e0279446d379"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/wangpingAttack-1.ba8cba0154.png",
+      "bytes": 5572199,
+      "sha256": "ba8cba01548d46a90d4083c4b1eb60633fc9e030f5240aa11d595fe1fcc1129a"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/wangpingAttack-2.6129c68a4a.png",
+      "bytes": 4914682,
+      "sha256": "6129c68a4a501cad2c28d4d989016a8c8bbedc737eba49bb608cefae8b7b3dcf"
+    },
+    {
+      "path": "assets/critical-actor-atlases-lossless/zhanghe.58eae09f32.png",
+      "bytes": 3080171,
+      "sha256": "58eae09f3275a9d6044606f91240da38578ba19fcf7d799fac35485d7231db9a"
+    },
+    {
+      "path": "assets/general-intros-v2/masu-chronicle.webp",
+      "bytes": 406604,
+      "sha256": "21f8e8a14f8f33c4bd02bd2c3ec1e71caebca1f895171449864f5c208aa6f554"
+    },
+    {
+      "path": "assets/general-intros-v2/wangping-chronicle.webp",
+      "bytes": 331846,
+      "sha256": "98699953cb083e82e98d1f2ee1901fb4adda3426539661b687c602d37173d4aa"
+    },
+    {
+      "path": "assets/general-intros-v2/zhanghe-chronicle.webp",
+      "bytes": 387284,
+      "sha256": "7a7de629cb9f56357a032831f436d1a4aa21fe0ddbe12fae5e9b1a14654acf71"
+    },
+    {
+      "path": "assets/main-C3zyMtDy.css",
+      "bytes": 20123,
+      "sha256": "4fbbf7149c00221c575862be7b6a1a1c33f1d9b4b5de1447520181f4893d1abc"
+    },
+    {
+      "path": "assets/main-DVZP2wf9.js",
+      "bytes": 264957,
+      "sha256": "54864a5ff18ad08092572f52fcf6f47dda050218cf6657742e9fe7e525c5c6d6"
+    },
+    {
+      "path": "assets/support-unit-animations/farmer-sheet.png",
+      "bytes": 422181,
+      "sha256": "4605e2f0f4e6112cd1c92f1f6b0eb160480861deb3567afe2da994a5b6bc506c"
+    },
+    {
+      "path": "assets/ui/gameplay-background.png",
+      "bytes": 3456881,
+      "sha256": "687ceb4bc6eb4bf08b2063588d2586dfec4685b9a4deadad95287224c9e2fdd8"
+    },
+    {
+      "path": "assets/ui/weapon-drop-box.png",
+      "bytes": 858321,
+      "sha256": "776bac89ece6b61871401ff5ad58ce69bf591b71aed8b7d06e748f8d280e6ca1"
+    },
+    {
+      "path": "assets/ui/weapon-masu-star-crossbow.png",
+      "bytes": 991346,
+      "sha256": "87fff71871370bef100ea7b7e8cc4ed0eb834adbb94760aa6942385e137dba69"
+    },
+    {
+      "path": "assets/ui/weapon-wangping-ring-pommel-blade.png",
+      "bytes": 586708,
+      "sha256": "21a4ace8c51615c997974b84c48c5cda4db04972df09770013747b7e65b68d98"
+    },
+    {
+      "path": "audio/bgm/battle-bgm.mp3",
+      "bytes": 2545370,
+      "sha256": "5ea80703d346b0af7841d857e45b6bea5f2ec0b53427794a35cbd9bfd633dcba"
+    },
+    {
+      "path": "audio/bgm/game-bgm-loop.wav",
+      "bytes": 1589838,
+      "sha256": "b6975a8929773e3b3ee5a36263d8f4ead0a826f93344b86e0b9cde5dc3ccb43d"
+    },
+    {
+      "path": "audio/changyuan/changyuan-report.mp3",
+      "bytes": 162580,
+      "sha256": "f1d179006b763e2b0d46a070a9e600af29b3d74426f10b89186d06fb983818b4"
+    },
+    {
+      "path": "audio/character-attacks/bow_attack.wav",
+      "bytes": 288102,
+      "sha256": "a2008b3a0e55f5ee18ffd82523eb470b7dfa9e596b0b6dfdf8a5343d2740f51a"
+    },
+    {
+      "path": "audio/character-attacks/cavalry_attack.wav",
+      "bytes": 288102,
+      "sha256": "e324741a55bb22d50fa2cc5374441a47f17c68bcfb8d5840c8410da2502198bf"
+    },
+    {
+      "path": "audio/character-attacks/general_pike_attack.wav",
+      "bytes": 288102,
+      "sha256": "ad5d60163e60df238d0bb456102464880762c020543adf88fc93889301a5af3e"
+    },
+    {
+      "path": "audio/character-attacks/knife_attack.wav",
+      "bytes": 288102,
+      "sha256": "9dc8dbfde1a9057d972ad810dd6f574876a0ea0e6344c0b308bfb6f32b7d9284"
+    },
+    {
+      "path": "audio/character-attacks/manifest.json",
+      "bytes": 1491,
+      "sha256": "71b9a63002f4334e5014f73ca474f63a99a368da04ccea15a6a4f9f0637956dd"
+    },
+    {
+      "path": "audio/effects/shovel-trimmed.wav",
+      "bytes": 137358,
+      "sha256": "1ec24c0248c94309b2f1da109bf17095d939d340cf87744e162d8ec8dcf315d6"
+    },
+    {
+      "path": "audio/effects/shovel.mp3",
+      "bytes": 28681,
+      "sha256": "4fbe02cd7a83de1aa010613c1ee28768468ddcae2c736e8e8ce834efe52ce0f0"
+    },
+    {
+      "path": "audio/enemy-squads/wei.mp3",
+      "bytes": 76922,
+      "sha256": "5e90da1dd5b35599f6f4fdd1f84e8a25c833ddeffbb9e8a83c1cfc35be14f709"
+    },
+    {
+      "path": "audio/feedback-materials/bamboo-stamp.wav",
+      "bytes": 74132,
+      "sha256": "eb8223d57359f50869fbaa4e56d1c6332b1d0ebd800f60fe45e155aefe22a838"
+    },
+    {
+      "path": "audio/feedback-materials/bowstring-pluck.wav",
+      "bytes": 77660,
+      "sha256": "91e8db03d2e34278a1bcbd1fc5b59ac1445139fa33b491090f92658f5c306526"
+    },
+    {
+      "path": "audio/feedback-materials/bronze-chime.wav",
+      "bytes": 162332,
+      "sha256": "1126220149b7de86217d0190077947fe8664428bde310dc3120795f81af311df"
+    },
+    {
+      "path": "audio/feedback-materials/brush-write.wav",
+      "bytes": 155276,
+      "sha256": "ca2bf3f8943f846d11d6217b02b36f901da876ac5f344e479a3e15de81d4dd28"
+    },
+    {
+      "path": "audio/feedback-materials/card-lift.wav",
+      "bytes": 52964,
+      "sha256": "95ed2ea512810cfff1d8d14232bf2fcdbf23e4e5905326d8d5598e1ff73b0e98"
+    },
+    {
+      "path": "audio/feedback-materials/cloth-whoosh.wav",
+      "bytes": 127052,
+      "sha256": "e8909a2f115722a27680b0b67fb7ee4270fbc724378568e3fa5e89fadedb4053"
+    },
+    {
+      "path": "audio/feedback-materials/crossbow-lock.wav",
+      "bytes": 102356,
+      "sha256": "68c724b8ab322d4ee83702dd2cc26376a0e57c0925ba04448d9ac4b5d29ce707"
+    },
+    {
+      "path": "audio/feedback-materials/earth-settle.wav",
+      "bytes": 74132,
+      "sha256": "c8c43dc6799494291ca8ea83ab9a5e17b79e81eea0e9eec955776f99482cb801"
+    },
+    {
+      "path": "audio/feedback-materials/empty-bucket.wav",
+      "bytes": 151748,
+      "sha256": "45ba8c33bde991ec0dd0ac03c20d383b5b894011c68ce7c84dc8c22f848d86ad"
+    },
+    {
+      "path": "audio/feedback-materials/iron-clasp.wav",
+      "bytes": 91772,
+      "sha256": "0ea660e178b0c5792843bb5746f1d84b8e5b507f53444d96c631fac636227f62"
+    },
+    {
+      "path": "audio/feedback-materials/leather-slot.wav",
+      "bytes": 81188,
+      "sha256": "49cf270df17fb864d007f1bff5d3f1a1dcf6d67cdf845737dcc0fc4974e26158"
+    },
+    {
+      "path": "audio/feedback-materials/manifest.json",
+      "bytes": 3277,
+      "sha256": "3b35c36cb60ed4461bafaa4e08fc79e00953a6c1b41ba7b967d8df18b321266e"
+    },
+    {
+      "path": "audio/feedback-materials/paper-close.wav",
+      "bytes": 49436,
+      "sha256": "7ba18ce0f86455561bd1d2b8490780cb6e990e0d21399ff1c1be9e589fcc77ce"
+    },
+    {
+      "path": "audio/feedback-materials/paper-unfurl.wav",
+      "bytes": 109412,
+      "sha256": "5f5c4825e31b0bce6c79c022caced4057486f8a5676d6ce2388a89fb372da0c6"
+    },
+    {
+      "path": "audio/feedback-materials/shield-wood-hit.wav",
+      "bytes": 84716,
+      "sha256": "fb8e823727c0df0db17dca61083ef051d3388a77d4c0a8242e0b373856088290"
+    },
+    {
+      "path": "audio/feedback-materials/war-drum.wav",
+      "bytes": 127052,
+      "sha256": "ae813af992312fd7fb1f0fc02cb3363f90a3fc1e82e73c77a249500903d5293a"
+    },
+    {
+      "path": "audio/feedback-materials/water-slosh.wav",
+      "bytes": 162332,
+      "sha256": "ef2a8666270db15271e8d58519d1c50c6b30db417450cae39f0c89182819ff72"
+    },
+    {
+      "path": "audio/feedback-materials/weapon-reveal.wav",
+      "bytes": 169388,
+      "sha256": "25b4109219e1235fc3872fc909a7fd92af964683087cee37c1141c31a5f5b7a1"
+    },
+    {
+      "path": "audio/feedback-materials/wood-block-double.wav",
+      "bytes": 67076,
+      "sha256": "626b6da03a4aa3c6f8e78b68a4a757dbff380ad151ecf7775b8fd9302d39f6b3"
+    },
+    {
+      "path": "audio/feedback-materials/wood-case-drop.wav",
+      "bytes": 119996,
+      "sha256": "4b82c5f5959e77e0a6ab0b04febe87fb8a81debe44ef49f91cbdad03b509ce12"
+    },
+    {
+      "path": "audio/feedback-materials/wood-crack.wav",
+      "bytes": 91772,
+      "sha256": "d0d5cc44cf80726944f18ee89cf60f60fcf1a05df7e27778649c0c29eb8b0d2f"
+    },
+    {
+      "path": "audio/general-card-source-v3/close-source-1.wav",
+      "bytes": 122924,
+      "sha256": "f381bc53ca9b6fcaba6e50c0da3d7af1ce2715c2d43d7e84e08bce436d9ebbf9"
+    },
+    {
+      "path": "audio/general-card-source-v3/close-source-2.wav",
+      "bytes": 126764,
+      "sha256": "48b099c6864c3556f293399eb608523ce25cf9489e71fac8563eb4e778c680e7"
+    },
+    {
+      "path": "audio/general-card-source-v3/close-source-3.wav",
+      "bytes": 96044,
+      "sha256": "8ba4e88c37ca9f255bf9d42abb4e7782adec91096597f8f854563a92dc8431ec"
+    },
+    {
+      "path": "audio/general-card-source-v3/manifest.json",
+      "bytes": 6108,
+      "sha256": "7af43b1ccd56a5f79702f491b70b8721be8bd82c3e230abed2354a0830ddf198"
+    },
+    {
+      "path": "audio/general-card-source-v3/masu-source-1.wav",
+      "bytes": 161324,
+      "sha256": "3331a3b4a7a1c7b3bf7555c3440f7e618b739482f18c12ed0c8ac4c5f3ab2c1b"
+    },
+    {
+      "path": "audio/general-card-source-v3/masu-source-2.wav",
+      "bytes": 134444,
+      "sha256": "05a6a6a38ebdcc79fbfc4b2cf12cdbb6da0a3b6a03f39fd437a22a60d2e84e04"
+    },
+    {
+      "path": "audio/general-card-source-v3/masu-source-3.wav",
+      "bytes": 134444,
+      "sha256": "5e5d2c6aa5b3600c7af9982324cd0c95fe051867f791f203691ceb294e21c352"
+    },
+    {
+      "path": "audio/general-card-source-v3/wangping-source-1.wav",
+      "bytes": 176684,
+      "sha256": "9158369692289e9b0602e45d19a49fb6b9b9d0cbbb1f51f44cd6b806860a25d4"
+    },
+    {
+      "path": "audio/general-card-source-v3/wangping-source-2.wav",
+      "bytes": 142124,
+      "sha256": "f17f6a74b07d0815c1bb161c5475d32586c55b4c2145f78c84347660e38e51ad"
+    },
+    {
+      "path": "audio/general-card-source-v3/wangping-source-3.wav",
+      "bytes": 142124,
+      "sha256": "1e5aa4b6c6d305fed97bda262cb5963bd73aff61baea521dc271d9f26e601f81"
+    },
+    {
+      "path": "audio/general-card-source-v3/zhanghe-source-1.wav",
+      "bytes": 145964,
+      "sha256": "96970ed167ad40fcb9035337d0a7ffb22187b471f9a6f2a6ac13cd208fdbd494"
+    },
+    {
+      "path": "audio/general-card-source-v3/zhanghe-source-2.wav",
+      "bytes": 157484,
+      "sha256": "0e5f4a68ae4c4cb19cb8426cd31cb4482e1aa0178ad97de182c1889016ba2504"
+    },
+    {
+      "path": "audio/general-card-source-v3/zhanghe-source-3.wav",
+      "bytes": 161324,
+      "sha256": "11df0977c49428d0d63219a4a616a5d456dd5beadc62da5cfb2c91747a745465"
+    },
+    {
+      "path": "audio/ultimate-voices/masu_voice.mp3",
+      "bytes": 51435,
+      "sha256": "eade82c3552072448acff07275f06c0a805b0b2948d0d5845e48a235191c512d"
+    },
+    {
+      "path": "audio/ultimate-voices/wangping_voice.mp3",
+      "bytes": 55228,
+      "sha256": "641dc06ab7962fe2382a0bae6a1b3b81cf19004e0dce86ac69a9d3ec62f9f47e"
+    },
+    {
+      "path": "audio/ultimate-voices/zhanghe_voice.mp3",
+      "bytes": 53711,
+      "sha256": "ac861d03b491dd91fba2d42fbd2927c64286d108b436486578577ea4af741f92"
+    },
+    {
+      "path": "curated-animation-assets/camp-static.png",
+      "bytes": 112483,
+      "sha256": "429f88dd1af08d9c1b7346c621acdc4ac80efa9cc1c7a6bde95141e9b4efbb97"
+    },
+    {
+      "path": "curated-animation-assets/glyph-he.png",
+      "bytes": 152656,
+      "sha256": "ba6031178dad5d2df5f3deb1d7a64d6e3195d75fc938fb6edf6d0be9106f946b"
+    },
+    {
+      "path": "curated-animation-assets/glyph-ma.png",
+      "bytes": 647060,
+      "sha256": "f0370959ec023a291e7c437d46c2ba4dec24a87ad367d99de83d3c18f7640d27"
+    },
+    {
+      "path": "curated-animation-assets/glyph-ping.png",
+      "bytes": 173006,
+      "sha256": "7dc0f0c184936ce95b562a2b051dd560d5d576da2cf5424144da43c97b7d7560"
+    },
+    {
+      "path": "curated-animation-assets/glyph-su.png",
+      "bytes": 707005,
+      "sha256": "f7b93f6485fb0b1eea770eef604d83f543a3595dce3d818acff1b92d70f1383b"
+    },
+    {
+      "path": "curated-animation-assets/glyph-wang.png",
+      "bytes": 168380,
+      "sha256": "00711746d030ce433de5bf152714d519f32708e547d680572053a98fb0574b5a"
+    },
+    {
+      "path": "curated-animation-assets/glyph-zhang.png",
+      "bytes": 125858,
+      "sha256": "7b93b2434689c915818f3ca8a5dc47b61871ca06573b6016d67321c78495cec0"
+    },
+    {
+      "path": "curated-animation-assets/manifest.json",
+      "bytes": 1116,
+      "sha256": "a21ba635e06956e31059123da7fdb7d7270af9151af3e615cfac186c7c09fd77"
+    },
+    {
+      "path": "curated-animation-assets/masu-explosion-a.png",
+      "bytes": 67055,
+      "sha256": "352b77ba370260ac59650deb23506b9dae303f322fa9b400b56e4c1b58cae278"
+    },
+    {
+      "path": "curated-animation-assets/masu-explosion-b.png",
+      "bytes": 112978,
+      "sha256": "ad9033168e3d14c79f37b2e1ddd9021c8ae78b11f817a32af2cff876bae592c8"
+    },
+    {
+      "path": "curated-animation-assets/wangping-ground-impact.png",
+      "bytes": 242384,
+      "sha256": "9f88b38399746cb0f0744cfb66e4618b0d987d95d5f3dd1a8ca9322fa690a350"
+    },
+    {
+      "path": "curated-animation-assets/zhanghe-cape.png",
+      "bytes": 191192,
+      "sha256": "31b96aeab56ca09f2ab4cbb8a7d0fccde5252c7c95a75ae162f55679cf6411bb"
+    },
+    {
+      "path": "curated-animation-assets/zhanghe-energy-ring.png",
+      "bytes": 192057,
+      "sha256": "5508e4780cfe7d32df932d87bfb76d3160c5f3ac06306660993d90feb30c1360"
+    },
+    {
+      "path": "curated-animation-assets/zhanghe-slash-trail.png",
+      "bytes": 196271,
+      "sha256": "81a6e1f057cbd825e67b8ba4ca0a31a0895bad52b0104a60fb488a934341bdaa"
+    },
+    {
+      "path": "curated-animation-assets/zhanghe-spear.png",
+      "bytes": 254778,
+      "sha256": "273f7770e0ed2bfed05bf953d5e2eace026d1cfdbeed3f39a526d7b6d2f99880"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 287,
+      "sha256": "fe706355612b1c8e5bb843fbbd13a45fa90cce26d0d1abd0f3f693c564b45784"
+    },
+    {
+      "path": "handdrawn-glyphs/general.masu_ink.png",
+      "bytes": 49396,
+      "sha256": "92b2f39e237b058060626bdf6185bf2b47af50f9bc95248ba799320d1cffe3c0"
+    },
+    {
+      "path": "handdrawn-glyphs/general.wangping_ink.png",
+      "bytes": 32042,
+      "sha256": "c27d01a292155d2db1b827a3b179264874a8261b7a796b5f8677a85d080a3910"
+    },
+    {
+      "path": "handdrawn-glyphs/general.zhuge_ink.png",
+      "bytes": 49036,
+      "sha256": "205366a5b9beb7e9918c3e2cad5279a626b242a03f5940b43711ffacc7ceee5f"
+    },
+    {
+      "path": "handdrawn-glyphs/general.zhugeliang_ink.png",
+      "bytes": 72072,
+      "sha256": "23011406e6128e057cf3532717fbcc4fafb1f40d9f9289653bb9cecd810275e5"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.feng_ink.png",
+      "bytes": 47631,
+      "sha256": "4bb8eca16babd3a58c3044fa8721dca7adad25c24575d3410f0491d76a5471ca"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.ge_ink.png",
+      "bytes": 48443,
+      "sha256": "2ea2ea331f96379acd0bde84ec545eec8416c8a6c0cec7048c5fdab8e9351772"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.he_ink.png",
+      "bytes": 42091,
+      "sha256": "59e9dacc6afa1f4e6d9dfc0007cb1e91c9ff04e043d3f8b3afaf8ed333c6dd54"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.jun_ink.png",
+      "bytes": 36761,
+      "sha256": "2250d920cd77801798da36c99ec80c2db7d6c9dee316111d3aa733d034368e92"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.liang_ink.png",
+      "bytes": 24767,
+      "sha256": "fdc64ad237dcdd4c3d4d2dac5c3e2506be15ed4d325ceae666b99ca4fe7d0946"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.ma_ink.png",
+      "bytes": 37518,
+      "sha256": "2471a8ef37262e57f6c1c58a30de13d19ecd91d9e31c4b5fc9a3a5f5024d3013"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.ping_ink.png",
+      "bytes": 30228,
+      "sha256": "2a81f44ca8655fbc180586ef14e1586f24ce6d011f14a0eea9ff46cf23cce2cf"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.shan_ink.png",
+      "bytes": 22439,
+      "sha256": "293a728d93a9d4330cdfa1deb302a6853ae5fbd988b4700606eba7d2c3727e1b"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.shu_ink.png",
+      "bytes": 49326,
+      "sha256": "fca6208e71da0ee52ea8b04f827373cd5df544778121590b12d3d8b6ecfcb211"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.shui_ink.png",
+      "bytes": 32134,
+      "sha256": "8e673d9e5f28eed0a6e7989a276755938aaa26ed53cd19645e0ca5e26ca6251d"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.si_ink.png",
+      "bytes": 38030,
+      "sha256": "d94a95c7a37a2c4cd378f0583e428cf18b7ac9ebe0b54d2f0223080cfa25f116"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.su_ink.png",
+      "bytes": 29760,
+      "sha256": "1bc8fadea4ce06ece0878dcb5bf4a20ea6035c8143dc5a091d6283dee60f6c3a"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.wang_ink.png",
+      "bytes": 20144,
+      "sha256": "9a1be34562e911e2abcf4ed68f673e31c2c8d4211c054c30aa9e7c4faf203642"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.wei_ink.png",
+      "bytes": 58215,
+      "sha256": "d8be9826093c59d6763cb8e5d687681fbf7a9bf897ee8b9ad356f2a74624ae09"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.xian_ink.png",
+      "bytes": 34333,
+      "sha256": "d3f7d71cf1f999f20df122b8aa6ffc857857044cdd1b36ac0c2d90f17fcdce18"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.yi_ink.png",
+      "bytes": 60689,
+      "sha256": "8fbffc4172a59253a5b0cb738dec77e33597e67e7b849e31bca0f1e16d2fdf65"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.ying_ink.png",
+      "bytes": 45784,
+      "sha256": "28efd0954b5a6612bf0d454bbf4e052fd8507d94864ed845a337907d3c121d86"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.zhang_ink.png",
+      "bytes": 47590,
+      "sha256": "db2896de6d8e166dcf23c5672013bb6f5937667f90d94b1d1876ae6fefe9d3eb"
+    },
+    {
+      "path": "handdrawn-glyphs/glyph.zhu_ink.png",
+      "bytes": 42024,
+      "sha256": "e44a309b6e9b5bfd17a9b50bc7bccbd61ef01b1a3dc7c39bfdf626cf200c3398"
+    },
+    {
+      "path": "handdrawn-glyphs/jieting-actor-animation-pack.json",
+      "bytes": 173970,
+      "sha256": "3c53c48d530e15fd134dccf875e30b2aca8fb665823123b8b009b7657a9cbae0"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2117,
+      "sha256": "48a9b7c3153e7085f4160c476066d3509514a3661950472ba2cfb3aacf7925ac"
+    }
+  ]
+}

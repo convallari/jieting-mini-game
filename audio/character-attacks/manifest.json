@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "runtimeDurationMs": 1000,
+  "samplingPolicy": "same-source-range-as-runtime-animation",
+  "items": {
+    "knife_attack": {
+      "source": "separated-voice/火柴人三国刀盾兵攻击动画-vocals.wav",
+      "sourceRange": [
+        9,
+        83
+      ],
+      "sourceFrameRate": 24,
+      "runtimeDurationMs": 1000,
+      "sourceContactFrame": 75,
+      "runtimeContactMs": 892,
+      "removedSourceRange": null
+    },
+    "bow_attack": {
+      "source": "separated-bgm/火柴人三国弓箭兵攻击动画-instrumental-candidate.wav",
+      "sourceRange": [
+        5,
+        121
+      ],
+      "sourceFrameRate": 24,
+      "runtimeDurationMs": 1000,
+      "sourceContactFrame": 57,
+      "runtimeContactMs": 448,
+      "removedSourceRange": null
+    },
+    "cavalry_attack": {
+      "source": "separated-voice/火柴人三国骑兵攻击动画-vocals.wav",
+      "sourceRange": [
+        1,
+        121
+      ],
+      "sourceFrameRate": 24,
+      "runtimeDurationMs": 1000,
+      "sourceContactFrame": 55,
+      "runtimeContactMs": 450,
+      "removedSourceRange": [
+        0.27,
+        1.76
+      ]
+    },
+    "general_pike_attack": {
+      "source": "separated-bgm/火柴人三国枪兵攻击动画-instrumental-candidate.wav",
+      "sourceRange": [
+        1,
+        57
+      ],
+      "sourceFrameRate": 24,
+      "runtimeDurationMs": 1000,
+      "sourceContactFrame": 55,
+      "runtimeContactMs": 964,
+      "removedSourceRange": null
+    }
+  }
+}

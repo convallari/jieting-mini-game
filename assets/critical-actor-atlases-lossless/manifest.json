@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "version": "f815093a1457",
+  "generatedAt": "2026-08-08T09:41:11.041Z",
+  "sourceBytes": 68640397,
+  "optimizedBytes": 56697980,
+  "assets": [
+    {
+      "key": "masu-1",
+      "url": "assets/critical-actor-atlases-lossless/masu-1.3fd64a5423.png",
+      "bytes": 5100237,
+      "sha256": "3fd64a5423c3f0e999056883edf86db1e6a528f4df350ca436e9493222777bad",
+      "mimeType": "image/png",
+      "frameSize": 512,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 64
+    },
+    {
+      "key": "masu-2",
+      "url": "assets/critical-actor-atlases-lossless/masu-2.d3ca9bf5d0.png",
+      "bytes": 4500454,
+      "sha256": "d3ca9bf5d08f0fef9074aec42a1fd2f5140d3c6db4a887f07c5266518e6997a6",
+      "mimeType": "image/png",
+      "frameSize": 512,
+      "columns": 8,
+      "startFrame": 64,
+      "frameCount": 57
+    },
+    {
+      "key": "wangpingAttack-1",
+      "url": "assets/critical-actor-atlases-lossless/wangpingAttack-1.ba8cba0154.png",
+      "bytes": 5572199,
+      "sha256": "ba8cba01548d46a90d4083c4b1eb60633fc9e030f5240aa11d595fe1fcc1129a",
+      "mimeType": "image/png",
+      "frameSize": 640,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 64
+    },
+    {
+      "key": "wangpingAttack-2",
+      "url": "assets/critical-actor-atlases-lossless/wangpingAttack-2.6129c68a4a.png",
+      "bytes": 4914682,
+      "sha256": "6129c68a4a501cad2c28d4d989016a8c8bbedc737eba49bb608cefae8b7b3dcf",
+      "mimeType": "image/png",
+      "frameSize": 640,
+      "columns": 8,
+      "startFrame": 64,
+      "frameCount": 57
+    },
+    {
+      "key": "dao",
+      "url": "assets/critical-actor-atlases-lossless/dao.687dfb6b12.png",
+      "bytes": 492038,
+      "sha256": "687dfb6b123083ee33d0f3ace6256af5252cbad300cd9d01c73b14cb6d436e9e",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 5,
+      "startFrame": 0,
+      "frameCount": 30
+    },
+    {
+      "key": "qiang",
+      "url": "assets/critical-actor-atlases-lossless/qiang.d490d160dc.png",
+      "bytes": 305680,
+      "sha256": "d490d160dc27f75a78bf1c3b9c4802b407b62018723feb512971ede05966c0fb",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 5,
+      "startFrame": 0,
+      "frameCount": 30
+    },
+    {
+      "key": "gong",
+      "url": "assets/critical-actor-atlases-lossless/gong.f8dfa75210.png",
+      "bytes": 922494,
+      "sha256": "f8dfa75210eee627370b72714faddb1d658b751dbbe8aae9b8a5e9628fc70074",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 5,
+      "startFrame": 0,
+      "frameCount": 30
+    },
+    {
+      "key": "ji",
+      "url": "assets/critical-actor-atlases-lossless/ji.8e8fe83a5a.png",
+      "bytes": 1092611,
+      "sha256": "8e8fe83a5a08f4031be866d1b518ec7bd9ab505a3538b83f08e38bfd82a5c601",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 5,
+      "startFrame": 0,
+      "frameCount": 30
+    },
+    {
+      "key": "daoIdle",
+      "url": "assets/critical-actor-atlases-lossless/daoIdle.4d0c50e595.png",
+      "bytes": 1012539,
+      "sha256": "4d0c50e595cb8bd6acecc9a406b494f7f586591b064d0d250333faddf4fd4991",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 53
+    },
+    {
+      "key": "qiangIdle",
+      "url": "assets/critical-actor-atlases-lossless/qiangIdle.65fa536441.png",
+      "bytes": 569919,
+      "sha256": "65fa536441a33a9bd935ad8acffa225d2b7db365d8faa9403766668366cf630e",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 60
+    },
+    {
+      "key": "gongIdle",
+      "url": "assets/critical-actor-atlases-lossless/gongIdle.01d7dce810.png",
+      "bytes": 1224045,
+      "sha256": "01d7dce810a6a4a61809aa5f35d30d43c3ee13a2f98c3bf1949d5224be99fc15",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 60
+    },
+    {
+      "key": "jiIdle",
+      "url": "assets/critical-actor-atlases-lossless/jiIdle.2051c1bf8d.png",
+      "bytes": 1968354,
+      "sha256": "2051c1bf8d9a44be94ce9b99be3106d7d8f87e71600ed3504cc45fd8f6313638",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 60
+    },
+    {
+      "key": "infantry",
+      "url": "assets/critical-actor-atlases-lossless/infantry.a3ad629516.png",
+      "bytes": 5391086,
+      "sha256": "a3ad629516fdcba225f721f43092bf4a17d188bc6a9be16fda2f38d1381d3105",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 121
+    },
+    {
+      "key": "cavalry",
+      "url": "assets/critical-actor-atlases-lossless/cavalry.24fbe52ad2.png",
+      "bytes": 4529968,
+      "sha256": "24fbe52ad23b5a398c45936c70829d037a40bb3760b1b52965e2a2137623e4a5",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 121
+    },
+    {
+      "key": "heavyShield",
+      "url": "assets/critical-actor-atlases-lossless/heavyShield.a6c71bc4c1.png",
+      "bytes": 5443279,
+      "sha256": "a6c71bc4c18546a4e4aad44ee78f4ddc156e94d1f87892b06be8a73a1b0f8802",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 121
+    },
+    {
+      "key": "swordShield",
+      "url": "assets/critical-actor-atlases-lossless/swordShield.2d12e93030.png",
+      "bytes": 4107167,
+      "sha256": "2d12e93030f9d42c3076eea9ac33a946c638faaaf103563a38c6e0279446d379",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 121
+    },
+    {
+      "key": "zhanghe",
+      "url": "assets/critical-actor-atlases-lossless/zhanghe.58eae09f32.png",
+      "bytes": 3080171,
+      "sha256": "58eae09f3275a9d6044606f91240da38578ba19fcf7d799fac35485d7231db9a",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 121
+    },
+    {
+      "key": "camp",
+      "url": "assets/critical-actor-atlases-lossless/camp.d18fc04241.png",
+      "bytes": 6471057,
+      "sha256": "d18fc0424124494e4405ce5df2ebf38a90dc4b110bf2e30293accc4e08cb8320",
+      "mimeType": "image/png",
+      "frameSize": 256,
+      "columns": 8,
+      "startFrame": 0,
+      "frameCount": 120
+    }
+  ],
+  "actors": {
+    "masu": {
+      "label": "马谡",
+      "category": "general",
+      "fps": 24,
+      "frameCount": 121,
+      "parts": [
+        "masu-1",
+        "masu-2"
+      ],
+      "displayScale": 1.08
+    },
+    "wangpingAttack": {
+      "label": "王平攻击",
+      "category": "general",
+      "fps": 24,
+      "frameCount": 121,
+      "parts": [
+        "wangpingAttack-1",
+        "wangpingAttack-2"
+      ],
+      "displayScale": 0.98
+    },
+    "dao": {
+      "label": "刀兵",
+      "category": "shu-unit",
+      "fps": 24,
+      "frameCount": 30,
+      "parts": [
+        "dao"
+      ],
+      "displayScale": 0.9
+    },
+    "qiang": {
+      "label": "枪兵",
+      "category": "shu-unit",
+      "fps": 24,
+      "frameCount": 30,
+      "parts": [
+        "qiang"
+      ],
+      "displayScale": 0.9
+    },
+    "gong": {
+      "label": "弓兵",
+      "category": "shu-unit",
+      "fps": 24,
+      "frameCount": 30,
+      "parts": [
+        "gong"
+      ],
+      "displayScale": 0.9
+    },
+    "ji": {
+      "label": "骑兵",
+      "category": "shu-unit",
+      "fps": 24,
+      "frameCount": 30,
+      "parts": [
+        "ji"
+      ],
+      "displayScale": 0.9
+    },
+    "daoIdle": {
+      "label": "刀盾兵备战",
+      "category": "shu-unit",
+      "fps": 12,
+      "frameCount": 53,
+      "parts": [
+        "daoIdle"
+      ],
+      "displayScale": 0.9
+    },
+    "qiangIdle": {
+      "label": "枪兵备战",
+      "category": "shu-unit",
+      "fps": 12,
+      "frameCount": 60,
+      "parts": [
+        "qiangIdle"
+      ],
+      "displayScale": 0.9
+    },
+    "gongIdle": {
+      "label": "弓兵备战",
+      "category": "shu-unit",
+      "fps": 12,
+      "frameCount": 60,
+      "parts": [
+        "gongIdle"
+      ],
+      "displayScale": 0.9
+    },
+    "jiIdle": {
+      "label": "骑兵备战",
+      "category": "shu-unit",
+      "fps": 12,
+      "frameCount": 60,
+      "parts": [
+        "jiIdle"
+      ],
+      "displayScale": 0.9
+    },
+    "infantry": {
+      "label": "魏军步兵",
+      "category": "enemy",
+      "fps": 24,
+      "frameCount": 121,
+      "parts": [
+        "infantry"
+      ],
+      "displayScale": 0.9
+    },
+    "cavalry": {
+      "label": "魏军骑兵",
+      "category": "enemy",
+      "fps": 24,
+      "frameCount": 121,
+      "parts": [
+        "cavalry"
+      ],
+      "displayScale": 0.9
+    },
+    "heavyShield": {
+      "label": "魏军大刀盾兵",
+      "category": "enemy",
+      "fps": 24,
+      "frameCount": 121,
+      "parts": [
+        "heavyShield"
+      ],
+      "displayScale": 0.9
+    },
+    "swordShield": {
+      "label": "魏军剑盾兵",
+      "category": "enemy",
+      "fps": 24,
+      "frameCount": 121,
+      "parts": [
+        "swordShield"
+      ],
+      "displayScale": 0.9
+    },
+    "zhanghe": {
+      "label": "张郃",
+      "category": "enemy",
+      "fps": 24,
+      "frameCount": 121,
+      "parts": [
+        "zhanghe"
+      ],
+      "displayScale": 1.02
+    },
+    "camp": {
+      "label": "蜀军营寨",
+      "category": "enemy",
+      "fps": 24,
+      "frameCount": 120,
+      "parts": [
+        "camp"
+      ],
+      "displayScale": 1.08
+    }
+  }
+}

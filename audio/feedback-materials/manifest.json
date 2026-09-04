@@ -1,0 +1,152 @@
+{
+  "sampleRate": 44100,
+  "channels": 2,
+  "sourceLayers": [
+    "knife",
+    "pike",
+    "cavalry",
+    "shovel"
+  ],
+  "assets": {
+    "paper-unfurl": {
+      "file": "paper-unfurl.wav",
+      "duration": 0.62,
+      "peak": 0.91,
+      "rms": 0.165,
+      "bytes": 109412
+    },
+    "paper-close": {
+      "file": "paper-close.wav",
+      "duration": 0.28,
+      "peak": 0.91,
+      "rms": 0.127,
+      "bytes": 49436
+    },
+    "bamboo-stamp": {
+      "file": "bamboo-stamp.wav",
+      "duration": 0.42,
+      "peak": 0.91,
+      "rms": 0.1501,
+      "bytes": 74132
+    },
+    "shield-wood-hit": {
+      "file": "shield-wood-hit.wav",
+      "duration": 0.48,
+      "peak": 0.91,
+      "rms": 0.1857,
+      "bytes": 84716
+    },
+    "war-drum": {
+      "file": "war-drum.wav",
+      "duration": 0.72,
+      "peak": 0.91,
+      "rms": 0.2403,
+      "bytes": 127052
+    },
+    "iron-clasp": {
+      "file": "iron-clasp.wav",
+      "duration": 0.52,
+      "peak": 0.91,
+      "rms": 0.1224,
+      "bytes": 91772
+    },
+    "bronze-chime": {
+      "file": "bronze-chime.wav",
+      "duration": 0.92,
+      "peak": 0.91,
+      "rms": 0.1476,
+      "bytes": 162332
+    },
+    "bowstring-pluck": {
+      "file": "bowstring-pluck.wav",
+      "duration": 0.44,
+      "peak": 0.91,
+      "rms": 0.1725,
+      "bytes": 77660
+    },
+    "wood-case-drop": {
+      "file": "wood-case-drop.wav",
+      "duration": 0.68,
+      "peak": 0.91,
+      "rms": 0.177,
+      "bytes": 119996
+    },
+    "wood-crack": {
+      "file": "wood-crack.wav",
+      "duration": 0.52,
+      "peak": 0.91,
+      "rms": 0.143,
+      "bytes": 91772
+    },
+    "weapon-reveal": {
+      "file": "weapon-reveal.wav",
+      "duration": 0.96,
+      "peak": 0.91,
+      "rms": 0.1454,
+      "bytes": 169388
+    },
+    "cloth-whoosh": {
+      "file": "cloth-whoosh.wav",
+      "duration": 0.72,
+      "peak": 0.91,
+      "rms": 0.1742,
+      "bytes": 127052
+    },
+    "leather-slot": {
+      "file": "leather-slot.wav",
+      "duration": 0.46,
+      "peak": 0.91,
+      "rms": 0.189,
+      "bytes": 81188
+    },
+    "brush-write": {
+      "file": "brush-write.wav",
+      "duration": 0.88,
+      "peak": 0.91,
+      "rms": 0.0924,
+      "bytes": 155276
+    },
+    "card-lift": {
+      "file": "card-lift.wav",
+      "duration": 0.3,
+      "peak": 0.91,
+      "rms": 0.1326,
+      "bytes": 52964
+    },
+    "earth-settle": {
+      "file": "earth-settle.wav",
+      "duration": 0.42,
+      "peak": 0.91,
+      "rms": 0.1446,
+      "bytes": 74132
+    },
+    "wood-block-double": {
+      "file": "wood-block-double.wav",
+      "duration": 0.38,
+      "peak": 0.91,
+      "rms": 0.1985,
+      "bytes": 67076
+    },
+    "crossbow-lock": {
+      "file": "crossbow-lock.wav",
+      "duration": 0.58,
+      "peak": 0.91,
+      "rms": 0.1504,
+      "bytes": 102356
+    },
+    "water-slosh": {
+      "file": "water-slosh.wav",
+      "duration": 0.92,
+      "peak": 0.91,
+      "rms": 0.1381,
+      "bytes": 162332
+    },
+    "empty-bucket": {
+      "file": "empty-bucket.wav",
+      "duration": 0.86,
+      "peak": 0.91,
+      "rms": 0.1639,
+      "bytes": 151748
+    }
+  }
+}

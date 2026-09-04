@@ -1,0 +1,240 @@
+{
+  "format": "jieting-general-card-original-source-v3",
+  "policy": {
+    "sourceSeparation": false,
+    "synthesis": false,
+    "generatedNoise": false,
+    "pitchOrTimeProcessing": false,
+    "layering": false
+  },
+  "clips": {
+    "zhanghe-source-1": {
+      "file": "zhanghe-source-1.wav",
+      "source": "output/audio-extraction/source-audio/魏国张郃.wav",
+      "start": 0.16,
+      "end": 0.92,
+      "duration": 0.76,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.32779,
+      "gain": 2.2,
+      "outputPeak": 0.72115,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    },
+    "zhanghe-source-2": {
+      "file": "zhanghe-source-2.wav",
+      "source": "output/audio-extraction/source-audio/魏国张郃.wav",
+      "start": 1.3,
+      "end": 2.12,
+      "duration": 0.82,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.51087,
+      "gain": 1.6051,
+      "outputPeak": 0.82,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    },
+    "zhanghe-source-3": {
+      "file": "zhanghe-source-3.wav",
+      "source": "output/audio-extraction/source-audio/魏国张郃.wav",
+      "start": 2.98,
+      "end": 3.82,
+      "duration": 0.84,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.46375,
+      "gain": 1.7682,
+      "outputPeak": 0.82,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    },
+    "masu-source-1": {
+      "file": "masu-source-1.wav",
+      "source": "output/audio-extraction/source-audio/马谡第二版.wav",
+      "start": 0.78,
+      "end": 1.62,
+      "duration": 0.84,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.70595,
+      "gain": 1.1616,
+      "outputPeak": 0.82,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    },
+    "masu-source-2": {
+      "file": "masu-source-2.wav",
+      "source": "output/audio-extraction/source-audio/马谡第二版.wav",
+      "start": 2.06,
+      "end": 2.76,
+      "duration": 0.7,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.53301,
+      "gain": 1.5384,
+      "outputPeak": 0.82,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    },
+    "masu-source-3": {
+      "file": "masu-source-3.wav",
+      "source": "output/audio-extraction/source-audio/马谡第二版.wav",
+      "start": 2.76,
+      "end": 3.46,
+      "duration": 0.7,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.2613,
+      "gain": 2.2,
+      "outputPeak": 0.57485,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    },
+    "wangping-source-1": {
+      "file": "wangping-source-1.wav",
+      "source": "output/audio-extraction/source-audio/王平第二版.wav",
+      "start": 0.02,
+      "end": 0.94,
+      "duration": 0.92,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.43895,
+      "gain": 1.8681,
+      "outputPeak": 0.82,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    },
+    "wangping-source-2": {
+      "file": "wangping-source-2.wav",
+      "source": "output/audio-extraction/source-audio/王平第二版.wav",
+      "start": 1.56,
+      "end": 2.3,
+      "duration": 0.74,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.39823,
+      "gain": 2.0591,
+      "outputPeak": 0.82,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    },
+    "wangping-source-3": {
+      "file": "wangping-source-3.wav",
+      "source": "output/audio-extraction/source-audio/王平第二版.wav",
+      "start": 2.4,
+      "end": 3.14,
+      "duration": 0.74,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.59644,
+      "gain": 1.3748,
+      "outputPeak": 0.82,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    },
+    "close-source-1": {
+      "file": "close-source-1.wav",
+      "source": "output/audio-extraction/source-audio/马谡第二版.wav",
+      "start": 4.4,
+      "end": 5.04,
+      "duration": 0.64,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.10434,
+      "gain": 2.2,
+      "outputPeak": 0.22955,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    },
+    "close-source-2": {
+      "file": "close-source-2.wav",
+      "source": "output/audio-extraction/source-audio/王平第二版.wav",
+      "start": 4.38,
+      "end": 5.04,
+      "duration": 0.66,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.32126,
+      "gain": 2.2,
+      "outputPeak": 0.70678,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    },
+    "close-source-3": {
+      "file": "close-source-3.wav",
+      "source": "output/audio-extraction/source-audio/魏国张郃.wav",
+      "start": 4.54,
+      "end": 5.04,
+      "duration": 0.5,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sourcePeak": 0.51304,
+      "gain": 1.5983,
+      "outputPeak": 0.82,
+      "operations": [
+        "crop",
+        "dc-remove",
+        "8ms-fade-in",
+        "90ms-fade-out",
+        "capped-gain"
+      ]
+    }
+  }
+}

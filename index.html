@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <title>蜀军守战小游戏原型</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="./assets/main-DVZP2wf9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-C3zyMtDy.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <div id="ultimateImpactFlash" class="ultimate-impact-flash" aria-hidden="true"></div>
+      <canvas id="game" aria-label="蜀军守战小游戏原型"></canvas>
+      <section id="generalPresentation" class="general-presentation" data-actor="zhanghe" data-mode="encounter" data-phase="encounter" role="dialog" aria-modal="true" aria-label="张郃人物志" aria-hidden="true">
+        <div class="general-presentation__backdrop" aria-hidden="true"></div>
+        <div class="general-presentation__shadow" aria-hidden="true"></div>
+        <div class="general-presentation__frame">
+          <div class="general-presentation__portrait" aria-hidden="true">
+            <img id="generalPresentationPortrait" src="./assets/general-intros-v2/zhanghe-chronicle.webp" alt="" />
+          </div>
+          <div class="general-presentation__content">
+            <div id="generalPresentationSkills" class="general-presentation__skills"></div>
+            <div class="general-presentation__footer">
+              <span id="generalPresentationTiming"></span>
+              <div class="general-presentation__actions">
+                <button id="generalPresentationCancel" class="general-presentation__cancel" type="button">取消</button>
+                <button id="generalPresentationChallenge" type="button">应战</button>
+              </div>
+            </div>
+          </div>
+          <div class="general-presentation__corner corner-a" aria-hidden="true"></div>
+          <div class="general-presentation__corner corner-b" aria-hidden="true"></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
